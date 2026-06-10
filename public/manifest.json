@@ -1,0 +1,12 @@
+{
+  "name": "FUEL — Sports Nutrition Lab",
+  "short_name": "FUEL",
+  "description": "Nutrizione sportiva: BMI, adiposità, metabolismo, dispendio LAF e MET, dieta e integratori con IA.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0E1A",
+  "theme_color": "#0A0E1A",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
